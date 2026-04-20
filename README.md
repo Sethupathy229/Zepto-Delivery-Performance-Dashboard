@@ -20,12 +20,6 @@ This project analyzes Zepto delivery performance using Power BI. It focuses on d
 
 ## 📷 Dashboard Preview
 <img width="1156" height="660" alt="image" src="https://github.com/user-attachments/assets/ed00f0d3-c828-4ac8-a3e1-e76dde29cf1a" />
-
-
-## 📂 Files
-
-
-
 ## 🚀 Outcome
 
 Identified key factors affecting delivery delays and provided actionable insights to improve delivery efficiency and customer satisfaction.
